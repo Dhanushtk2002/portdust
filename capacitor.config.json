@@ -1,0 +1,9 @@
+{
+  "appId": "com.nimacademy.app",
+  "appName": "Nim Academy",
+  "webDir": "public",
+  "server": {
+    "url": "https://student-dashboard-frontend-topaz.vercel.app/",
+    "cleartext": true
+  }
+}
